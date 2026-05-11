@@ -1,0 +1,17 @@
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\TextAnalyzer.exe
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\TextAnalyzer.deps.json
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\TextAnalyzer.runtimeconfig.json
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\TextAnalyzer.dll
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\TextAnalyzer.pdb
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\bin\Debug\net8.0\Porter2Stemmer.dll
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.csproj.AssemblyReference.cache
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.AssemblyInfoInputs.cache
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.AssemblyInfo.cs
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.csproj.CoreCompileInputs.cache
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnal.EE558467.Up2Date
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.dll
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\refint\TextAnalyzer.dll
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.pdb
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\TextAnalyzer.genruntimeconfig.cache
+D:\MultiThreadTextAnalyzer\TextAnalyzer\TextAnalyzer\obj\Debug\net8.0\ref\TextAnalyzer.dll

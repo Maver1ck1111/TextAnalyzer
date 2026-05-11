@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SK7/K2uCjPQ=",
+  "success": true,
+  "projectFilePath": "D:\\MultiThreadTextAnalyzer\\TextAnalyzer\\TextAnalyzer\\TextAnalyzer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\test\\.nuget\\packages\\porter2stemmer\\1.0.0\\porter2stemmer.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
